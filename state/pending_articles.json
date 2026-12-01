@@ -1,37 +1,61 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "articles": {
     "1": {
-      "url": "https://replit.com/blog/search",
-      "title": "We Built a Search Engine",
-      "source_name": "Replit Blog",
-      "author": "Søren Rood",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "source_name": "GitHub AI Blog",
+      "author": "Timothée Defoin",
       "category": "ai",
-      "description": "For the past few months, we have been building a Replit-native search engine. It is remarkably powerful, and we are really excited for you all to try it out. We believe that you should be able to find anything on Replit in less than 30 seconds.\n\nThis might sound simple, but when you have 100 million+ Repls, it becomes complicated. :)\n\nWhen you search for something on Replit today, you'll see a page with relevant results from the following categories:\n\nRepls\n\nTemplates\n\nCode (yes, code)"
+      "description": "<p>How Copilot code review combines independent AI reviewers to find more bugs with less noise.</p>\n<p>The post <a href=\"https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/\">More agents, fewer blind spots: Inside GitHub Copilot code review</a> appeared first on <a href=\"https://github.blog\">The GitHub Blog</a>.</p>"
     },
     "2": {
-      "url": "https://replit.com/blog/build-a-speech-to-text-app-with-assemblyai-on-replit",
-      "title": "Build a Speech-to-Text App with AssemblyAI on Replit",
-      "source_name": "Replit Blog",
-      "author": "Replit Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title": "How agents are reshaping software engineering",
+      "source_name": "Google AI Blog",
+      "author": "Lindsay Schneider",
       "category": "ai",
-      "description": "Transcription, or speech-to-text (STT), is a very helpful feature for various use cases, from AI assistants to video captioning. You can use it to create immersive virtual experiences and accessible interfaces unlike ever before. It’s no wonder STT-driven apps and services are in high demand.\n\nIn this article, you’ll learn how to implement STT functionality in your own app with ease using AssemblyAI. Its API provides simple access to advanced AI models that can transcribe your audio or video files and even real-time streams.\n\nYou’ll use AssemblyAI together with React, Next.js, and Replit to build a simple app for transcribing uploaded files. You can follow along with the repl here.\n\nWhat Is AssemblyAI\n\nBefore diving in, take a moment to get to know AssemblyAI and its vast feature set.\n\nOn top of both real-time and async transcription, AssemblyAI API provides many features related to general audio intelligence:"
+      "description": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
     },
     "3": {
-      "url": "https://replit.com/blog/making-real-time-chat-app-with-supabase-on-replit",
-      "title": "Making a Real-Time Chat App with Supabase on Replit",
-      "source_name": "Replit Blog",
-      "author": "Replit Blog",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "source_name": "Hugging Face",
+      "author": "Hugging Face",
       "category": "ai",
-      "description": "Firebase is arguably the most popular backend as a service (BaaS) offering. It’s created by Google and comes with almost everything you’d need to create a great app, including a database, file storage, user authentication, and real-time communication. However, it’s closed source, meaning all your and your users’ data is under Google’s control.\n\nThat’s where Supabase can help. Supabase is an open source Firebase alternative that aims to provide a similar set of functionalities and development experience, without controlling your data.\n\nIn this article, you’ll learn how to use Supabase together with Replit, a cloud-based IDE, to create a real-time chat app. You’ll see how powerful and versatile both Supabase and Replit are and how you can use them to create an amazing app in no time.\n\nYou can follow along with the tutorial using this repl.\n\nHow the Chat App Works\n\nBefore diving into the code, let’s talk about the stack and how the chat works."
+      "description": ""
     },
     "4": {
-      "url": "https://replit.com/blog/operating-principles",
-      "title": "Operating Principles",
-      "source_name": "Replit Blog",
-      "author": "Replit Blog",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "source_name": "Hugging Face",
+      "author": "Hugging Face",
       "category": "ai",
-      "description": "Mission first\n\nComputers are the most powerful tools to exist in the history of humanity. Sadly most people are mere consumers of these machines. Only a relative few–the professional software developer–can use this superpower to its fullest extent. It’s creating an unbalanced world where there are programmers, and then there are those who are programmed. The situation is analogous to literacy before the printing press, where only the powerful had access to books and written communication. The invention of the printing press led to democratic, scientific, and industrial revolutions, but it took about a century from creation to revolution, which meant that an entire generation of people had to grow up with new skills, outlooks, and ways of learning and communicating.\n\nReplit exists to enable the next billion software creators. Our bet is that if more people can create software more people would want to do it. If more people code, more people will be able to independently create and generate wealth on the internet, regardless of their background. If we’re successful, anyone who's willing to learn and generate good ideas will be wealthy.\n\nAdvancing our mission is not only a business imperative—it’s also a moral one. Anything that distracts us from our mission will be ruthlessly cut.\n\nThink radical\n\nWhen we first put coding in the browser, people said it was stupid, and that nobody wanted what we were building. When we made coding multiplayer, they said no one would want to work this way. When we said we said learning and building is one and the same, no one wanted to fund us; they said we’re not focused enough. Every step of the way, we’ve questioned norms, we’ve taken contrarian technology bets that paid off years in the future, and we’ve hired people no one wanted to hire who are now industry leaders. We’re going to keep doing it especially when people tell us it sounds crazy."
+      "description": ""
+    },
+    "5": {
+      "url": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+      "title": "What AI is doing to us, How to write skills, Are we building better things",
+      "source_name": "UX Collective",
+      "author": "Fabricio Teixeira",
+      "category": "ux",
+      "description": "<h4>Weekly curated resources for designers — thinkers and makers.</h4><figure><a href=\"https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?postPublishedType=repub\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*YdxYgb09OqmTYShG.png\" /></a></figure><p>This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning along the way. In a way, it’s also an evolution of the State of UX we used to publish here on the UX Collective at the end of every year. But now, looking inward.</p><p><a href=\"https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?postPublishedType=repub\"><strong>What working with AI is doing to us</strong></a><strong> →</strong></p><figure><a href=\"https://bit.ly/uxc-opt5\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*vmMj8D8j92O_DiWI.png\" /></a></figure><p><a href=\"https://bit.ly/uxc-opt5\"><strong>What can you build when AI has read all your user research?</strong></a><strong> →<br /></strong>[Sponsored] We’ll show you live. Dec 7, 3 PM EST: connect Claude, ChatGPT or Gemini to a real research library, explore what it surfaces, and take it into Figma. Hosted by Optimal. Register for the recording if you can’t attend.</p><h3>Editor picks</h3><ul><li><a href=\"https://medium.com/design-bootcamp/are-we-actually-building-better-things-the-great-software-bazaar-c2494d208934\"><strong>Are we actually building better things?</strong></a><strong> →</strong><br />The great software bazaar.<br />By <a href=\"https://medium.com/u/8b69bee90384\">Dàniel Dalia</a></li><li><a href=\"https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe\"><strong>Who draws the in-betweens?</strong></a><strong> →</strong><br />Authorship has always lived in the decisions.<br />By <a href=\"https://medium.com/u/fae178dda4b6\">Alessandro Cofone</a></li><li><a href=\"https://uxdesign.cc/lessons-from-3d-scanning-st-johns-co-cathedral-700911d61cfe\"><strong>Lessons from 3D scanning St John’s Co-Cathedral</strong></a><strong> →</strong><br />7 nights, 99,000 photographs, 25 billion triangles.<br />By <a href=\"https://medium.com/u/9a2114515441\">Dylan Seychell</a></li></ul><p><em>The UX Collective is an independent design publication that elevates unheard design voices and helps designers think more critically about their work.</em></p><figure><a href=\"https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*-AXdw6-iSizkEOpK.png\" /></a></figure><p><a href=\"https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4\"><strong>The attack of the giant AI design slop monster</strong></a><strong> →<br /></strong>By <a href=\"https://medium.com/u/c1af477c93a5\">Tania Ostanina</a></p><h3>Make me think</h3><ul><li><a href=\"https://naildrivin5.com/blog/2026/11/18/the-answer-to-slop-is-accountability.html?ref=sidebar\"><strong>The answer to slop is accountability</strong></a><strong> →</strong><br />“Before AI, shitty product features fall to the product managers (PMs). Assuming the programmers built what was asked, then what was asked of them is the problem. That’s on the PM. I don’t see any difference now that AI is available as a tool for building features.”</li><li><a href=\"https://www.seangood.win/articles/high-fidelity-low-definition?ref=sidebar\"><strong>High fidelity, low definition</strong></a><strong> →</strong><br />“There was a natural, sequential process of design artifacts moving from whiteboards or system maps (low fidelity) to pixel perfect mockups and interactive prototypes (high fidelity). Producing high fidelity used to take time, attention, and effort. Now, we (and our PMs) can generate a realistic prototype in minutes. How should we think about prototype fidelity in an AI-native world?”</li><li><a href=\"https://mattstromawn.com/writing/mirror-mode/?ref=sidebar\"><strong>Mirror mode</strong></a><strong> →</strong><br />“Should designers code work in production? Even before the Cambrian explosion of AI-enabled-design, design engineers introduced a new genre of hot takes: designers should either work directly from the production codebase, or ignore production and build and maintain a separate prototyping sandbox. Both sides are valid, but the internet does not abide nuance, so most teams I’ve worked with try to take either one approach or the other.”</li></ul><h3>Cool finds</h3><figure><a href=\"https://tegaki.ink/?ref=sidebar\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*dS_3i_P4-XorhsL4.png\" /></a></figure><p><a href=\"https://tegaki.ink/?ref=sidebar\"><strong>Tegaki: every font, written by hand</strong></a><strong> →</strong></p><figure><a href=\"https://www.chimera.audio/?ref=sidebar\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*YOYRpdRQOxljrbw5.png\" /></a></figure><p><a href=\"https://www.chimera.audio/?ref=sidebar\"><strong>Chimera: a voice grown from a simulated airway</strong></a><strong> →</strong></p><figure><a href=\"https://12ft.studio/lab/?ref=sidebar\"><img alt=\"\" src=\"https://cdn-images-1.medium.com/max/1024/0*8aUD0YR7Fdy_YaNT.png\" /></a></figure><p><a href=\"https://12ft.studio/lab/?ref=sidebar\"><strong>12ft Lab: experiments, tools and prototypes</strong></a> →</p><h3>Careers &amp; more</h3><ul><li><a href=\"https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d\"><strong>AI &amp; Intuition</strong></a><strong> →</strong><br />Machines want gut feelings while you’re telling me to ignore mine.<br />By <a href=\"https://medium.com/u/73e58dd22343\">Nicole Alexandra Michaelis</a></li><li><a href=\"https://uxdesign.cc/how-to-write-great-skills-91635bc45ada?sk=f053534512f3159cb73b2d5df615e995\"><strong>How to write great skills</strong></a><strong> →</strong><br />An advanced and practical guide to agent skills.<br />By <a href=\"https://medium.com/u/fdfb6f98971c\">Sen Lin</a></li><li><a href=\"https://uxdesign.cc/four-hidden-dimensions-of-effective-teams-be268c61cf44\"><strong>Four hidden dimensions of effective teams</strong></a><strong> →</strong><br />Company success isn’t about following a magic formula.<br />By <a href=\"https://medium.com/u/41385acbccae\">Kike Peña</a></li></ul><h3>Support the newsletter</h3><p>If you find our content helpful, here’s how you can support us:</p><ul><li>Check out <a href=\"https://bit.ly/uxc-opt5\">this week’s sponsor</a> and support their work too</li><li>Forward this email to a friend and invite them to <a href=\"https://newsletter.uxdesign.cc/\">subscribe</a></li><li><a href=\"https://uxdesigncc.medium.com/sponsor-the-ux-collective-newsletter-bf141c6284f\">Sponsor an edition</a></li></ul><img alt=\"\" height=\"1\" src=\"https://medium.com/_/stat?event=post.clientViewed&amp;referrerSource=full_rss&amp;postId=4b1cafb424e8\" width=\"1\" /><hr /><p><a href=\"https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8\">What AI is doing to us, How to write skills, Are we building better things</a> was originally published in <a href=\"https://uxdesign.cc\">UX Collective</a> on Medium, where people are continuing the conversation by highlighting and responding to this story.</p>"
+    },
+    "6": {
+      "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+      "title": "We’ve designed away the disagreement",
+      "source_name": "UX Collective",
+      "author": "Aurélie Radom",
+      "category": "ux",
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*P1ti1iQluD3wij0m5bTp-Q.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">What happens when algorithms and AI assistants stop challenging the way we think?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p></div>"
+    },
+    "7": {
+      "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+      "title": "Shut up and drive",
+      "source_name": "UX Collective",
+      "author": "Rita Kind-Envy",
+      "category": "ux",
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*WwA7dr62mBODuJsV.jpg\" width=\"2600\" /></a></p><p class=\"medium-feed-snippet\">Our obsession with conversational AI in cars might be making driving less safe; here&#x2019;s why.</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p></div>"
     }
   }
 }
