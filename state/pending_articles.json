@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "articles": {
     "1": {
-      "url": "https://huggingface.co/blog/qwen4",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "source_name": "Hugging Face",
-      "author": "Hugging Face",
+      "url": "https://replit.com/blog/encryption-y2k-moment",
+      "title": "Encryption just had its Y2K moment. And Replit is ready.",
+      "source_name": "Replit Blog",
+      "author": "Luis Héctor Chávez",
       "category": "ai",
-      "description": ""
+      "description": "You probably remember Y2K. The world worried computers would fail when the clock hit 2000. Then midnight came, and almost nothing happened, because engineers did the work ahead of time.\n\nEncryption has had an analogous version since the mid-1990s: Y2Q, the date at which quantum computers are able to break the asymmetric encryption that protects most of the internet. That’s the encryption that keeps information private as it travels online, like the passwords, payments, and messages your apps send and receive.\n\nExperts originally expected Y2Q sometime in the late 2020s or 2030s.\n\nOn Wednesday Dec 2, the NSA and other U.S. agencies said discoveries from leading AI labs may bring the Y2Q deadline sooner. The deadline has effectively moved from \"someday\" to \"some time between 2027 and 2028 at the latest.\"\n\nThere's no need to panic. Nothing has been broken yet, and officials say there's no immediate threat. What's changed is the timeline.\n\nWhat Replit has already done"
     },
     "2": {
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: a leading Physical AI model built for the edge",
       "source_name": "Hugging Face",
       "author": "Hugging Face",
       "category": "ai",
       "description": ""
     },
     "3": {
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "title": "AutoFA: Towards Targeted AI Improvement",
       "source_name": "Hugging Face",
       "author": "Hugging Face",
       "category": "ai",
       "description": ""
     },
     "4": {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "Edge AI in wonderland",
       "source_name": "Hugging Face",
       "author": "Hugging Face",
       "category": "ai",
       "description": ""
     },
     "5": {
-      "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
-      "title": "Hope lies where autocracies fail",
+      "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+      "title": "The people who hold design systems together",
       "source_name": "UX Collective",
-      "author": "Pekka Oskari Puhakka",
+      "author": "Chris R Becker",
       "category": "ux",
-      "description": "<h4>In 2019 I argued that adaptability at the grass-roots level outlives rule from the top. LLMs could serve either side, depending on us.</h4><figure><img alt=\"Illustration based on Melpomene and Thalia, muses of tragedy and comedy\" src=\"https://cdn-images-1.medium.com/max/1024/1*jlrdCvTgqlaD9IIzUs9Irw.png\" /><figcaption>Are we heading for tragedy or will we flourish?</figcaption></figure><p>In my previous few articles I have hinted at going back to exploring whether design systems could become the glue between the thinking minds in an organisation, instead of what they many times are: a channel rooted in a figurative ivory tower towards product teams working below. <a href=\"https://medium.com/user-experience-design-1/design-system-democracy-or-autocracy-19a65ab90855?sharedUserId=pekkaopuhakka\">My first article on Medium</a> was written during a year spent on building a global design system. Already then I was arguing that democratic design decision-making could overcome the bad habit of design system core groups often acting as autocratic ruling bodies. Since then, entire societies have moved towards more autocratic ruling, while we, working in digital design, have jumped <a href=\"https://medium.com/me/following-feed/publications/819cc2aaeee0\">all-in with LLMs in our design processes</a>, doing solo projects instead. At worst, narrow views might drive us further from each other and create services that serve their creators more than their users. At best, the technology will help us connect better with each other than anything before it.</p><p>Globally, autocratic decision-making is on the rise while we designers seem to rely on LLMs more often than on other humans. Market crises, pandemics and wars have led us to more polarised societies and left us leaning towards harder values. <a href=\"https://freedomhouse.org/article/new-report-global-freedom-declined-20th-consecutive-year-2025\">Freedom House</a> in its series on the status of democracies scored The United States, the past spearhead of trumpeting democracy, at its lowest. Today even attaching words like ‘autocracy’ or ‘democracy’ in the context of design feels almost appalling, yet the discussion about the importance of democratic decision-making is needed more than ever.</p><figure><img alt=\"A man celebrating the finnish ice hockey championship\" src=\"https://cdn-images-1.medium.com/max/1024/1*QaWeRs_X2IinaMWDUXoQ_w.jpeg\" /><figcaption>Celebration of Finnish Ice Hockey Championship, 1995</figcaption></figure><p>I spent my youth in Finland during the time when Nokia, one of the stars of Finnish digitalisation, promised to be “Connecting People”. This was at an age when the internet also started to become an everyday thing. Since then it has been seen that much of the promise of allowing voices to be heard hasn’t necessarily contributed to democracy’s benefit. Where the internet had a fairly optimistic beginning, the LLMs have had gloomier, more sinister associations attached to them. Mostly the fears seem to arise from the belief that an LLM could start acting independently of, and against us. In doing so, it would not fall too far from us ourselves.</p><p>Let’s amuse ourselves for a second by thinking that the introduction of artificial intelligence will actually start driving us away from autocratic decision-making. <a href=\"https://group.mercedes-benz.com/technology/digitalisation/artificial-intelligence/plm-ai.html\">Mercedes-Benz is building an AI backbone</a> to connect its engineering teams with the right information at the right time, while decisions stay with the teams. The company is claiming “up to 30 percent” faster development and “up to 50 percent” gains in individual engineering processes. Similarly, an organisation adopting a design system into its processes could deploy an LLM to better connect the design system stakeholders to the product teams. More than just connecting people, the LLM could act as a concierge in between, providing new builds and solutions to the parties, leaving much of the decision-making to the responsible counterparts. This could radically cut down the constant need for synchronisation, freeing time to tackle the most challenging questions and, best of all, to build a cross-organisational bond between the individuals. Sadly, historically, freed time has gone to more delivery akin to the <a href=\"https://en.wikipedia.org/wiki/Jevons_paradox\">Jevons paradox</a>. For example, email was expected to free us from sitting in meetings, but the meetings only extended to our email boxes thereafter. How we apply LLMs to our process is up to us. Whether the technology serves us better remains to be seen.</p><figure><img alt=\"Illustration based on Yin and Yang\" src=\"https://cdn-images-1.medium.com/max/1024/1*Liza5KjEP_YBvKqvIgnmYA.png\" /><figcaption>An unbalanced composition</figcaption></figure><p>As my entire career has been spent judging between the good, the bad and the downright ugly, I will next briefly ponder the worst-case scenario.</p><p>Greed runs deep in any one of us. We respond well to effectiveness and efficiency as long as they are in our own favour. Only an exemplary few can function purely altruistically. It is not far-fetched that the systems built by us would not act much differently from us, inheriting the bias if efficiency becomes the only value. I argue that in the future, whoever should be handed the chance to call the shots on design-related questions should primarily do so based on evidence, and not biases. But as long as we are serving other people, it needs to be balanced with humanistic values, not technical ones. If either the efficiency of an LLM becomes the right hand of the autocratic few, or an LLM begins to function as the autocrat itself, we are approaching the downright ugly outcome.</p><h4>Let’s continue exploring</h4><p>You need to build a system to have a system. This is still true. Whether it is built mostly by handcraft or by prompting will lead to different kinds of outcomes although they share their core nature. Following the logic set in the previous sentences and <a href=\"https://medium.com/user-experience-design-1/state-of-a-system-5c8473db1e9\">in my previous article</a>, any coded solution that deviates would be flagged by an LLM functioning as a concierge. An appointed governing party, or other decision-making framework, would then approve solutions to address the flagged deviations before releasing. In 2019 I already argued that the design system core group should act more as facilitators than rulers, and this still applies. Should a more challenging question arrive, e.g. a variation between cultural differences of the markets the product functions in, it is the governing body making the decisions and carefully choosing which variation is used and for what reason and having as the working basis that neither of the solutions is more right than the other. For improvements that could be seen to apply to both cultural markets, an LLM could once again function as a concierge to flag the possibility of converging, without relying as much on early syncing between the teams and individuals.</p><p>Machines will function only as we humans intend them to. So, are we creating services to serve people or our own interests? If the former, then we need to include other people in developing them. It is up to us whether we want the humanistic views brought in during the design and development phases, or arriving only from live users in the production stage. It remains to be seen whether our digital experiences become tragedy, pure comedy or something humanity will thrive on. All of us, not just some of us.</p><figure><img alt=\"Lithograph of Melpomene and Thalia by Johann Gottfried Schadow\" src=\"https://cdn-images-1.medium.com/max/1024/1*PYudQWbdE3wVpxOsdr20zQ.jpeg\" /><figcaption>Johann Gottfried Schadow 1764–1850, <a href=\"https://www.metmuseum.org/art/collection/search/383941\">Melpomene and Thalia</a> (1823–26)</figcaption></figure><p><em>This article comes at the end of another year. A new year could bring new topics, or hopefully new and optimistic angles added to a fresh array of publications.</em></p><img alt=\"\" height=\"1\" src=\"https://medium.com/_/stat?event=post.clientViewed&amp;referrerSource=full_rss&amp;postId=13e7c0fd370b\" width=\"1\" /><hr /><p><a href=\"https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b\">Hope lies where autocracies fail</a> was originally published in <a href=\"https://uxdesign.cc\">UX Collective</a> on Medium, where people are continuing the conversation by highlighting and responding to this story.</p>"
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2388/1*SeAvaber9Z-kXd6ZAmwWnA.png\" width=\"2388\" /></a></p><p class=\"medium-feed-snippet\">A discussion of the role of &#x201c;glue people&#x201d; in design systems</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p></div>"
     },
     "6": {
-      "url": "https://medium.com/@joe.njenga/i-tested-amazon-ergo-vs-opus-5-5-and-found-ergo-is-5x-cheaper-c058bda9ca70?source=rss-15bfc6bce2c9------2",
-      "title": "I Tested Amazon Ergo vs Opus 5.5 (And Found Ergo Is 5x Cheaper)",
+      "url": "https://medium.com/@joe.njenga/claude-code-kept-shipping-design-slop-these-5-fixes-changed-everything-4aeebfd5b3a5?source=rss-15bfc6bce2c9------2",
+      "title": "Claude Code Kept Shipping Design Slop (These 5 Fixes Changed Everything)",
       "source_name": "@joe.njenga",
       "author": "Joe Njenga",
       "category": "ux",
-      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@joe.njenga/i-tested-amazon-ergo-vs-opus-5-5-and-found-ergo-is-5x-cheaper-c058bda9ca70?source=rss-15bfc6bce2c9------2\"><img src=\"https://cdn-images-1.medium.com/max/1280/1*7zUZcyp9DYTkhU670rxWew.png\" width=\"1280\" /></a></p><p class=\"medium-feed-snippet\">Amazon just released Ergo, its first frontier open-weights model, and I tested it against Opus and found the real code difference.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@joe.njenga/i-tested-amazon-ergo-vs-opus-5-5-and-found-ergo-is-5x-cheaper-c058bda9ca70?source=rss-15bfc6bce2c9------2\">Continue reading on Medium »</a></p></div>"
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@joe.njenga/claude-code-kept-shipping-design-slop-these-5-fixes-changed-everything-4aeebfd5b3a5?source=rss-15bfc6bce2c9------2\"><img src=\"https://cdn-images-1.medium.com/max/1280/1*yJXm3zdFT0oto7gQwoUorw.png\" width=\"1280\" /></a></p><p class=\"medium-feed-snippet\">If you want to stop shipping Claude Code generated design slop, there is no other way but to add one of these free UI skills to your&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@joe.njenga/claude-code-kept-shipping-design-slop-these-5-fixes-changed-everything-4aeebfd5b3a5?source=rss-15bfc6bce2c9------2\">Continue reading on Medium »</a></p></div>"
     },
     "7": {
-      "url": "https://medium.com/@joe.njenga/laravel-rust-is-here-now-18x-faster-but-dont-switch-yet-05d28f17432e?source=rss-15bfc6bce2c9------2",
-      "title": "Laravel Rust Is Here (18x Faster Than PHP, But Don’t Switch Yet!)",
-      "source_name": "@joe.njenga",
-      "author": "Joe Njenga",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "Design Systems 101",
+      "source_name": "NNg",
+      "author": "Therese Fessenden",
       "category": "ux",
-      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@joe.njenga/laravel-rust-is-here-now-18x-faster-but-dont-switch-yet-05d28f17432e?source=rss-15bfc6bce2c9------2\"><img src=\"https://cdn-images-1.medium.com/max/1280/1*3v3L3VDnKFDoF2I76GulmA.png\" width=\"1280\" /></a></p><p class=\"medium-feed-snippet\">Laravel has been rewritten in Rust, which makes it up to 18 times faster than the PHP version under heavy traffic</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@joe.njenga/laravel-rust-is-here-now-18x-faster-but-dont-switch-yet-05d28f17432e?source=rss-15bfc6bce2c9------2\">Continue reading on Medium »</a></p></div>"
+      "description": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels."
     },
     "8": {
-      "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
-      "title": "Missing trash cans, shifting norms",
-      "source_name": "UX Collective",
-      "author": "Hiroshi Sato / 佐藤 仁",
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "title": "UX Research Cheat Sheet",
+      "source_name": "NNg",
+      "author": "Susan Farrell, Maria Rosala",
       "category": "ux",
-      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/1*1y8BdKcDWdqsKTubKTH4kQ.png\" width=\"5459\" /></a></p><p class=\"medium-feed-snippet\">On the expiration date of design, and why we&#x2019;re asked not to eat while walking</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p></div>"
+      "description": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen."
     }
   }
 }
