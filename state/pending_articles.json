@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "articles": {
     "1": {
-      "url": "https://replit.com/blog/encryption-y2k-moment",
-      "title": "Encryption just had its Y2K moment. And Replit is ready.",
-      "source_name": "Replit Blog",
-      "author": "Luis Héctor Chávez",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "title": "The latest AI news we announced in November 2026",
+      "source_name": "Google AI Blog",
+      "author": "News from Google Team",
       "category": "ai",
-      "description": "You probably remember Y2K. The world worried computers would fail when the clock hit 2000. Then midnight came, and almost nothing happened, because engineers did the work ahead of time.\n\nEncryption has had an analogous version since the mid-1990s: Y2Q, the date at which quantum computers are able to break the asymmetric encryption that protects most of the internet. That’s the encryption that keeps information private as it travels online, like the passwords, payments, and messages your apps send and receive.\n\nExperts originally expected Y2Q sometime in the late 2020s or 2030s.\n\nOn Wednesday Dec 2, the NSA and other U.S. agencies said discoveries from leading AI labs may bring the Y2Q deadline sooner. The deadline has effectively moved from \"someday\" to \"some time between 2027 and 2028 at the latest.\"\n\nThere's no need to panic. Nothing has been broken yet, and officials say there's no immediate threat. What's changed is the timeline.\n\nWhat Replit has already done"
+      "description": "iframe showing a hero asset moving through image cards depicting different AI news updates"
     },
     "2": {
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "source_name": "Hugging Face",
-      "author": "Hugging Face",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "source_name": "Google AI Blog",
+      "author": "Google AI Blog",
       "category": "ai",
-      "description": ""
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
     },
     "3": {
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "source_name": "Hugging Face",
-      "author": "Hugging Face",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "source_name": "GitHub AI Blog",
+      "author": "Pierre Tempel",
       "category": "ai",
-      "description": ""
+      "description": "<p>AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.</p>\n<p>The post <a href=\"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/\">How do you build securely when AI is writing more of the code?</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>"
     },
     "4": {
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "title": "Edge AI in wonderland",
-      "source_name": "Hugging Face",
-      "author": "Hugging Face",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "source_name": "GitHub AI Blog",
+      "author": "Jonathan Evans",
       "category": "ai",
-      "description": ""
+      "description": "<p>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.</p>\n<p>The post <a href=\"https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/\">Private vulnerability reporting is reshaping open source security on GitHub</a> appeared first on <a href=\"https://blog.github.com\">The GitHub Blog</a>.</p>"
     },
     "5": {
-      "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
-      "title": "The people who hold design systems together",
-      "source_name": "UX Collective",
-      "author": "Chris R Becker",
-      "category": "ux",
-      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2388/1*SeAvaber9Z-kXd6ZAmwWnA.png\" width=\"2388\" /></a></p><p class=\"medium-feed-snippet\">A discussion of the role of &#x201c;glue people&#x201d; in design systems</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p></div>"
-    },
-    "6": {
-      "url": "https://medium.com/@joe.njenga/claude-code-kept-shipping-design-slop-these-5-fixes-changed-everything-4aeebfd5b3a5?source=rss-15bfc6bce2c9------2",
-      "title": "Claude Code Kept Shipping Design Slop (These 5 Fixes Changed Everything)",
+      "url": "https://medium.com/@joe.njenga/i-tested-new-claude-code-autocompact-limit-a-trap-for-large-codebases-2fa6e87c3d9a?source=rss-15bfc6bce2c9------2",
+      "title": "I Tested (New) Claude Code Autocompact Limit (A Trap for Large Codebases)",
       "source_name": "@joe.njenga",
       "author": "Joe Njenga",
       "category": "ux",
-      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@joe.njenga/claude-code-kept-shipping-design-slop-these-5-fixes-changed-everything-4aeebfd5b3a5?source=rss-15bfc6bce2c9------2\"><img src=\"https://cdn-images-1.medium.com/max/1280/1*yJXm3zdFT0oto7gQwoUorw.png\" width=\"1280\" /></a></p><p class=\"medium-feed-snippet\">If you want to stop shipping Claude Code generated design slop, there is no other way but to add one of these free UI skills to your&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@joe.njenga/claude-code-kept-shipping-design-slop-these-5-fixes-changed-everything-4aeebfd5b3a5?source=rss-15bfc6bce2c9------2\">Continue reading on Medium »</a></p></div>"
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@joe.njenga/i-tested-new-claude-code-autocompact-limit-a-trap-for-large-codebases-2fa6e87c3d9a?source=rss-15bfc6bce2c9------2\"><img src=\"https://cdn-images-1.medium.com/max/1280/1*wiKBDFwpiM8IVLd9wldcHA.png\" width=\"1280\" /></a></p><p class=\"medium-feed-snippet\">Claude Code Autocompact limit has just shrunk by a whopping 59%; it wipes your active context at 400k tokens instead of letting you use&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@joe.njenga/i-tested-new-claude-code-autocompact-limit-a-trap-for-large-codebases-2fa6e87c3d9a?source=rss-15bfc6bce2c9------2\">Continue reading on Medium »</a></p></div>"
+    },
+    "6": {
+      "url": "https://medium.com/@joe.njenga/i-tried-amazon-ergo-on-claude-code-anthropic-has-a-new-problem-6f8106e0083f?source=rss-15bfc6bce2c9------2",
+      "title": "I Tried Amazon Ergo on Claude Code (Anthropic Has a New Problem)",
+      "source_name": "@joe.njenga",
+      "author": "Joe Njenga",
+      "category": "ux",
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@joe.njenga/i-tried-amazon-ergo-on-claude-code-anthropic-has-a-new-problem-6f8106e0083f?source=rss-15bfc6bce2c9------2\"><img src=\"https://cdn-images-1.medium.com/max/1280/1*bxT66Y1-wWpspxb-RBC9QQ.png\" width=\"1280\" /></a></p><p class=\"medium-feed-snippet\">I tested Amazon Ergo in Claude Code and discovered a new &#x2018;safe&#x2019; workflow for those users who don&#x2019;t like Chinese models.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@joe.njenga/i-tried-amazon-ergo-on-claude-code-anthropic-has-a-new-problem-6f8106e0083f?source=rss-15bfc6bce2c9------2\">Continue reading on Medium »</a></p></div>"
     },
     "7": {
-      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "title": "Design Systems 101",
-      "source_name": "NNg",
-      "author": "Therese Fessenden",
+      "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+      "title": "To write better, break the rules",
+      "source_name": "UX Collective",
+      "author": "Rita Kind-Envy",
       "category": "ux",
-      "description": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels."
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*pXDzrsTbuCXdquX_.jpg\" width=\"2600\" /></a></p><p class=\"medium-feed-snippet\">What we thought of writing before no longer works and won&#x2019;t get you hired. So what&#x2019;s the point of following the rules?</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p></div>"
     },
     "8": {
-      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "title": "UX Research Cheat Sheet",
-      "source_name": "NNg",
-      "author": "Susan Farrell, Maria Rosala",
+      "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+      "title": "Say it out loud: The answer to one of design’s most pressing problems",
+      "source_name": "UX Collective",
+      "author": "Kai Wong",
       "category": "ux",
-      "description": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen."
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/1346/1*W-xnnLMMzGs7uvs0CFql3Q.png\" width=\"1346\" /></a></p><p class=\"medium-feed-snippet\">How the ironies of automation are changing design, and how to solve it</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p></div>"
     }
   }
 }
