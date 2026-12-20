@@ -1,69 +1,45 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "articles": {
     "1": {
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "source_name": "Hugging Face",
       "author": "Hugging Face",
       "category": "ai",
       "description": ""
     },
     "2": {
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "source_name": "Google AI Blog",
-      "author": "Demis Hassabis",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "source_name": "Hugging Face",
+      "author": "Hugging Face",
       "category": "ai",
-      "description": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+      "description": ""
     },
     "3": {
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "source_name": "Hugging Face",
       "author": "Hugging Face",
       "category": "ai",
       "description": ""
     },
     "4": {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "source_name": "Hugging Face",
-      "author": "Hugging Face",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "source_name": "Google AI Blog",
+      "author": "Shanfeng Zhang",
       "category": "ai",
-      "description": ""
+      "description": "EmbeddingGemma for Biomedicine"
     },
     "5": {
-      "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
-      "title": "DOJ’s ADA Title II web accessibility rule explained",
-      "source_name": "UX Collective",
-      "author": "Daniel Berryhill",
-      "category": "ux",
-      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4\"><img src=\"https://cdn-images-1.medium.com/max/2600/0*0x5Ukjc62Z-sEvpV\" width=\"5496\" /></a></p><p class=\"medium-feed-snippet\">Deadlines, exceptions, and&#x2026; other exceptions</p><p class=\"medium-feed-link\"><a href=\"https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4\">Continue reading on UX Collective »</a></p></div>"
-    },
-    "6": {
-      "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "title": "Top 10 UX Articles of 2026",
-      "source_name": "NNg",
-      "author": "The Experts at NN/G",
-      "category": "ux",
-      "description": "These 10 user-experience articles published in 2026 were the most popular at launch."
-    },
-    "7": {
-      "url": "https://medium.com/design-bootcamp/great-designers-need-more-than-one-way-up-66fbc70e5fd3?source=rss-61fc6383ba67------2",
-      "title": "Great designers need more than one way up",
-      "source_name": "@hoangthoughts",
-      "author": "Hoang Nguyen",
-      "category": "ux",
-      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/design-bootcamp/great-designers-need-more-than-one-way-up-66fbc70e5fd3?source=rss-61fc6383ba67------2\"><img src=\"https://cdn-images-1.medium.com/max/1200/1*NVVHPjHOnmdjxhNzxA3jfQ.gif\" width=\"1200\" /></a></p><p class=\"medium-feed-snippet\">Why should a designer have to change careers to earn more?</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/design-bootcamp/great-designers-need-more-than-one-way-up-66fbc70e5fd3?source=rss-61fc6383ba67------2\">Continue reading on Bootcamp »</a></p></div>"
-    },
-    "8": {
-      "url": "https://medium.com/ai-software-engineer/anthropic-wag-is-here-stop-using-shared-agent-api-keys-7ccb27a3bb19?source=rss-15bfc6bce2c9------2",
-      "title": "I Found THIS Hack That Catches Misbehaving AI Agents!",
+      "url": "https://medium.com/@joe.njenga/anthropic-rattle-new-just-released-rust-like-programming-language-0906fc9d2118?source=rss-15bfc6bce2c9------2",
+      "title": "Anthropic Rattle: (New) Just Released Rust-Like Programming Language",
       "source_name": "@joe.njenga",
       "author": "Joe Njenga",
       "category": "ux",
-      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/ai-software-engineer/anthropic-wag-is-here-stop-using-shared-agent-api-keys-7ccb27a3bb19?source=rss-15bfc6bce2c9------2\"><img src=\"https://cdn-images-1.medium.com/max/1672/1*HJ30okMjEq3AubgIpO1Psg.png\" width=\"1672\" /></a></p><p class=\"medium-feed-snippet\">Your AI agents are probably sharing one API key right now, and nobody can tell which agent did what.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/ai-software-engineer/anthropic-wag-is-here-stop-using-shared-agent-api-keys-7ccb27a3bb19?source=rss-15bfc6bce2c9------2\">Continue reading on AI Software Engineer »</a></p></div>"
+      "description": "<div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/@joe.njenga/anthropic-rattle-new-just-released-rust-like-programming-language-0906fc9d2118?source=rss-15bfc6bce2c9------2\"><img src=\"https://cdn-images-1.medium.com/max/1252/1*pk84qC9xdNkoLHd1qX6Jdg.png\" width=\"1252\" /></a></p><p class=\"medium-feed-snippet\">Anthropic has just released its own Rust-like programming language, built for a future where AI writes most of our software.</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@joe.njenga/anthropic-rattle-new-just-released-rust-like-programming-language-0906fc9d2118?source=rss-15bfc6bce2c9------2\">Continue reading on Medium »</a></p></div>"
     }
   }
 }
